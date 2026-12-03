@@ -1,0 +1,2 @@
+# Visual assets
+V2.0 uses original inline SVG artwork and generic line icons in index.html. No external images, official logo files, or third-party asset dependencies are included. Suggested future sources: https://lucide.dev/ , https://simpleicons.org/ , https://undraw.co/illustrations . Check each applicable license and trademark guideline before importing.
