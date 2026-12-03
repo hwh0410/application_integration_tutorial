@@ -1,0 +1,2 @@
+# Project agent instructions
+Read DESIGN.md and skills/frontend-design/SKILL.md before visual changes. Preserve Traditional Chinese content, all existing demo functionality, and explicit simulation labels. Keep static GitHub Pages compatibility; do not add backend services or credentials without explicit authorization. Check responsive layout and accessibility; verify public deployment after changes when possible.
